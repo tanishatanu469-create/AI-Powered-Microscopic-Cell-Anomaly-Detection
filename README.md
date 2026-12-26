@@ -49,26 +49,3 @@ POST 	/predict 	Upload a microscopic image for anomaly detection
 GET 	/ 	Health check endpoint
 ⚡ Installation Guide
 1️⃣ Clone Repository
-
-git clone https://github.com/Jaikumar2406/AI-Powered-Microscopic-Cell-Anomaly-Detection.git
-cd AI-Powered-Microscopic-Cell-Anomaly-Detection
-
-Setup Backend
-
-pip install -r requirements.txt
-uvicorn main:app --reload
-
-Setup Frontend
-
-cd frontend
-npm install
-npm start
-
-Training and Validation Loss
-image
-Training and Validation accuracy
-image
-prediction output
-image
-frontend
-Screenshot 2025-10-26 012842
